@@ -33,7 +33,7 @@ A modern, sleek Task Management application built with Flutter, featuring a beau
 ### Installation
 1.  **Clone the repository**:
      ```bash
-    https://github.com/fffshafi902-droid/enhanced-to-do-project.git
+    https://github.com/fffshafi902-droid/enhanced-toDo-project.git
     ```
 2.  **Navigate to the project directory**:
     ```bash
